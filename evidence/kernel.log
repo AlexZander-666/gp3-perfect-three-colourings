@@ -1,0 +1,108 @@
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+$ leanchecker -v Basic69 e3b5b19eae15e4be66b78a1d39b3128fb2f02f5fbc0385c155865aed3fee766d
+replaying Basic69
+exit 0 seconds 2.773
+$ leanchecker -v Graph69 b19fd447fd0286f942c80263ce5b8ff6ff3fb55a9596f0b2813cffc3f4cfb85c
+replaying Graph69
+exit 0 seconds 2.686
+$ leanchecker -v Spec69 937f480cc2cbb14cc815d421702fb95dfe784d265c9b2cbef3cb471ea7e60a98
+replaying Spec69
+exit 0 seconds 2.741
+$ leanchecker -v Data69 467328a3db9769770a250d686dcb82084877eadcf54bc41fd68976908d7d0f5c
+replaying Data69
+exit 0 seconds 2.505
+$ leanchecker -v Step69 1167fb8dd706a5e49e593264d3c097309ec64d79f7c5de776e16ba417bfe332c
+replaying Step69
+exit 0 seconds 2.395
+$ leanchecker -v Good69 8fda99d673e3c568af36a56d78ed21b78680153e03b85ce00998cbdda23d62e3
+replaying Good69
+exit 0 seconds 2.415
+$ leanchecker -v Sound69 38618b5fceeb9f692f78100211db97db0221ed09a7a0210a1b8104d2b88d58c0
+replaying Sound69
+exit 0 seconds 2.771
+$ leanchecker -v Case0 2c67a55dad33af594ea0d0b691dd71a150dec169678d979136527ec6b2e7bcdb
+replaying Case0
+exit 0 seconds 11.57
+$ leanchecker -v Case1 d760a4490f4f6e643b844c0cb92f7011e9fd3f9d5bebc255714f8e418c0e8285
+replaying Case1
+exit 0 seconds 11.659
+$ leanchecker -v Case2 c97da85ef0ce68eca637df382e0f7a5f1df3707f01eeb0744c1297c53aa59ac7
+replaying Case2
+exit 0 seconds 10.478
+$ leanchecker -v Case3 df6079c80fe5f2aa1059c7b95461b20deef10f251edc8cdadb52fcba7498dd0d
+replaying Case3
+exit 0 seconds 13.072
+$ leanchecker -v Case4 51999921c4bcf48a786a386cfafdf073d2753084b24eb35828f4c6131471011a
+replaying Case4
+exit 0 seconds 11.288
+$ leanchecker -v Case5 c50b78a2aa1a76714a4a98fac5c7acea25435d55295d173e2f024a248c62a9fc
+replaying Case5
+exit 0 seconds 8.665
+$ leanchecker -v Case6 d751bd1c4063dd6bdf6753102657a2db32356e53c6c002deb2c500343f198526
+replaying Case6
+exit 0 seconds 9.79
+$ leanchecker -v Case7 b0ca3ca56f564c58463e90f2c2f26ea8ad64414533a3fdd5fa493d022efec722
+replaying Case7
+exit 0 seconds 9.524
+$ leanchecker -v Case8 75eab21cfad10c6b01607fb97985c29653749df905a8bcdce4a1d4ddd056ef84
+replaying Case8
+exit 0 seconds 8.275
+$ leanchecker -v Case9 eedad37e754cc10bd32187dad1e6149c5fb691b6d581c4c83c43d8f84b8bd14d
+replaying Case9
+exit 0 seconds 10.367
+$ leanchecker -v Case10 7cf03524be684b25337d838791eed7f6a7047d278b6f52a48f20836d4c7ebeb9
+replaying Case10
+exit 0 seconds 10.582
+$ leanchecker -v Case11 ae8a49932a21d5db0fca777a6c02baa9265e6274e27a70ff6dd3aebdb3cdba98
+replaying Case11
+exit 0 seconds 8.429
+$ leanchecker -v Case12 584aa6574aa1849860ad3ae4f98421de0c783fbb960593f15e72599cf37cb512
+replaying Case12
+exit 0 seconds 10.0
+$ leanchecker -v Case13 62e4c692ec37e1be28577eaa9d31b9021c8ba687aedf6474c8acac5644321821
+replaying Case13
+exit 0 seconds 8.708
+$ leanchecker -v Case14 632e2b1da32d6396da46aa6a6d19a53fa103d77e9a118a8e1fec270ea6177b14
+replaying Case14
+exit 0 seconds 8.028
+$ leanchecker -v Case15 f44501c7709b9a851a36a26d9becb45059b578c2ed572fb5da0fd250395c9273
+replaying Case15
+exit 0 seconds 17.923
+$ leanchecker -v Case16 4fea9598307f0d8552d76caf1011d77445ecca7cc586a04457a2b034627a63af
+replaying Case16
+exit 0 seconds 11.579
+$ leanchecker -v Case17 ba7238af8d75679bf62a32b2de1ad8557caa5c4cc420d7bdbbea648ae48cf7bd
+replaying Case17
+exit 0 seconds 13.154
+$ leanchecker -v Catalogue69 b5509c28689a02dd5046494f0cc6fd8c15aaab735f07574f693653d8df46540d
+replaying Catalogue69
+exit 0 seconds 2.827
+$ leanchecker -v Rename69 8fa06c26011b9ce2140f1083a61039bd26545e1b9c847eb435a2c985b523ef5b
+replaying Rename69
+exit 0 seconds 2.382
+$ leanchecker -v Contract69 5c4b7dbe3eaea887ad5507d8c123617bd9f59e4f613fdb54aa9290384e8066b7
+replaying Contract69
+exit 0 seconds 2.663
+$ leanchecker -v Count69 832509d549b4457bf44fee24aef666f55a6ae99f209f5a78efa5a8306d06131d
+replaying Count69
+exit 0 seconds 2.636
+$ leanchecker -v Screen69 c64b5d7c4528a493ff51058555ba133fcae2f94a63731996aef0ea99d8619e5d
+replaying Screen69
+exit 0 seconds 6.344
+$ leanchecker -v Main69 42b0b66769c5b106b32ba72600e70017d26b3b5f921c9f9fc23142375f0eac02
+replaying Main69
+exit 0 seconds 2.927
+$ leanchecker -v Audit69 b32ffe3573071883d2cbf21dc56ab769a118ce73934d5228c6565351bcac6f48
+replaying Audit69
+exit 0 seconds 2.576
+PASS kernel 32 modules

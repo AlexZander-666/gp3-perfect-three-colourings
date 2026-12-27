@@ -1,0 +1,255 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,64,85}
+\usepackage[colorlinks,allcolors=ink,pdfauthor={Bowen Zuo and Xiaojuan Luo},
+pdftitle={Perfect three-colourings of GP(n,3) - Periods and labelled counts}]{hyperref}
+\newcommand{\GP}{\mathrm{GP}}
+\newcommand{\pair}[1]{\texttt{#1}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength\parindent{1.2em}
+\setlength\parskip{3pt}
+\raggedbottom
+\begin{document}
+\begin{center}
+{\Large\bfseries\color{ink}Perfect three-colourings of $\GP(n,3)$\\[4pt]
+Periods and labelled counts\par}
+\vspace{10pt}
+{\large Bowen Zuo \quad and \quad Xiaojuan Luo$^{*}$}\\[3pt]
+East China University of Science and Technology\\
+{\small \texttt{blackwhitez246@gmail.com} \qquad $^{*}$\texttt{luoxj@ecust.edu.cn}}\\
+{\small $^{*}$Corresponding author \qquad 27 December 2026}
+\end{center}
+\begin{abstract}
+We determine all surjective equitable three-colourings of the generalized
+Petersen graph with inner step three. Four quotient matrices occur up to
+relabelling. Every colouring repeats one of eleven pairs of words with a
+common shift. For fixed colour names the nonzero counts are 12, 15, 10 and
+12, independent of the number of repetitions. A finite check on eight
+colour coordinates suffices for all graph sizes. We give the check and a Lean proof
+from the labelled neighbour sets.
+\end{abstract}
+\section{The labelled classification}
+For $n\ge 7$, take vertices $a_i,b_i$ with indices in $\mathbb Z/n\mathbb Z$ and
+edges $a_i a_{i+1},a_i b_i,b_i b_{i+3}$. Given $M\in\mathbb Z_{\ge0}^{3\times3}$,
+write $N_M(n)$ for the number of surjections to $\{1,2,3\}$ in which every
+vertex of colour $c$ has $M_{cj}$ neighbours of colour $j$ for each $j$.
+Same-colour edges are allowed. We write a matrix as three rows of digits.
+\begin{theorem}\label{main}
+The following table gives all nonzero cases up to simultaneous permutation
+of rows and columns. The count is for the displayed matrix. It is zero if
+the divisibility condition fails or if the matrix is outside these four classes.
+\end{theorem}
+\begin{center}
+\small
+\begin{tabular}{@{}llccl@{}}
+\toprule
+Class & Matrix & Condition & $N_M(n)$ & Outer/inner blocks\\
+\midrule
+$P_{2211}$&\pair{120/111/021}&$4\mid n$&12&\pair{1221/2332}, \pair{2321/2321}, \pair{2332/1221}\\
+$P_{2212}$&\pair{120/102/021}&$5\mid n$&15&\pair{12321/23332}, \pair{23321/32231}, \pair{33232/22131}\\
+$P_{3112}$&\pair{030/102/012}&$5\mid n$&10&\pair{23321/33332}, \pair{33332/32231}\\
+$C$&\pair{012/102/111}&$4\mid n$&12&\pair{2331/3123}, \pair{3231/3132}, \pair{3321/2133}\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each displayed pair $u/v$ of length $d$ and each $0\le h<d$, assign
+\[
+  a_i\longmapsto u_{(i+h)\bmod d},\qquad
+  b_i\longmapsto v_{(i+h)\bmod d}
+\]
+with positions numbered from zero. This rule produces every solution exactly
+once. Its least positive common period is $d$. The same shift on the two
+layers matters. For example, at $n=8$ shifting only the inner word of the
+first pair one place to the left changes the row seen at $a_0$ from
+\pair{120} to \pair{111}.
+
+If $R_{ij}=M_{\pi(i),\pi(j)}$ for a representative $R$, apply $\pi$ to every
+colour of each solution for $R$. Fix one such permutation. Its inverse gives
+a bijection, so no factor for the stabilizer is needed. For example, on
+$\GP(10,3)$ there are 15 solutions for the second matrix and 10 for the third.
+\newpage
+\section{The matrices and the state space}
+The graph is connected by the outer cycle and the spokes. Its three neighbours
+at each vertex are distinct since $n>6$. Thus each row sums to three.
+Let $v_i$ be the positive size of colour class $i$. Counting edges gives
+\[
+ v_iM_{ij}=v_jM_{ji},\qquad
+ M_{12}M_{23}M_{31}=M_{13}M_{32}M_{21}.
+\]
+The second identity follows by multiplying around the triangle and cancelling
+$v_1v_2v_3$. The off-diagonal support is symmetric and connected. We recall
+the candidate list of \cite[Section 2]{aq} and \cite[Lemma 2.1]{k3}.
+
+For a path of colours with centre 2 the matrix is
+\[
+P_{psqr}=\begin{pmatrix}3-p&p&0\\q&3-q-r&r\\0&s&3-s\end{pmatrix}.
+\]
+Here $1\le p,s\le 3$, $q,r\ge1$ and $q+r\le3$. Interchanging the ends
+switches both $p,s$ and $q,r$. This gives six matrices for $q=r=1$ with
+$p\le s$ and nine for $(q,r)=(1,2)$. For a triangle, each row has at most
+one off-diagonal 2. The product identity puts the same number of twos on
+each orientation. There are either no twos or two of them. In the latter
+case they are on opposite arcs of one edge or in the same column. These
+possibilities give respectively $A_3=\pair{111/111/111}$,
+$A_4=\pair{012/111/210}$ and $C$. Of the $10^3$ labelled row triples,
+136 have symmetric support, 108 of these have no isolated colour, and
+88 also satisfy the product identity. The 88 reduce to the eighteen
+representatives above.
+
+Write $A_i,B_i$ for the two colours at index $i$, extended periodically to
+all integers. Record the state
+\[
+ S_i=(A_{i-1},A_i,B_{i-3},B_{i-2},B_{i-1},B_i,B_{i+1},B_{i+2})
+    =(L,A,U,V,W,B,Y,Z).
+\]
+For a colour $c$ write $e_c$ for its unit row. A step is possible exactly when
+\[
+ M_{A,*}-e_L-e_B=e_X,\qquad M_{B,*}-e_U-e_A=e_Q
+\]
+for some colours $X,Q$. Then $X=A_{i+1}$ and $Q=B_{i+3}$ are forced. Set
+\[
+ F(S_i)=(A,X,V,W,B,Y,Z,Q).
+\]
+The two new entries use the same spoke. This stays true when $3\mid n$
+and the inner layer has three components.
+
+\begin{lemma}\label{state}
+A pair of bi-infinite words satisfying both local row equations is determined
+by $S_0$. For these words a return of the state after $n$ steps is equivalent
+to $n$ being a common period.
+\end{lemma}
+\begin{proof}
+Forward extension is forced by $F$. In the image, $A,X,B,Q$ are known.
+Subtract $e_X+e_B$ from row $A$ and $e_Q+e_A$ from row $B$ to recover
+$e_L$ and $e_U$. This determines the preceding state as well. Induction in
+both directions recovers every state and hence its second and sixth
+coordinates. Apply uniqueness to a word and its translate. The converse
+follows from the eight coordinates.
+\end{proof}
+\newpage
+\section{A finite certificate for every length}
+A closed state sequence can be read as two words. Its first coordinate
+comes from the preceding second coordinate. The six inner coordinates
+overlap in five positions at consecutive steps. Extending the state sequence
+periodically therefore identifies them with offsets $-3$ through $2$ of the
+sixth coordinate. The two forced colours give exactly the two local
+neighbour equations, including across the origin.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For a matrix $M$ and a state $s$ let $T_0(s)=1$. Recursively put
+$T_{k+1}(s)=T_k(F(s))$ if the step exists and zero otherwise.
+The table lists $\sum_s T_{13}(s)$ and the lengths of the blocks
+found up to simultaneous shift. A dash denotes an empty set.
+\begin{center}
+\small
+\begin{tabular}{@{}llrr@{\qquad}llrr@{}}
+\toprule
+Class & Rows & States & Lengths & Class & Rows & States & Lengths\\
+\midrule
+$P_{1111}$ & \pair{210/111/012} & 0 & - & $P_{2112}$ & \pair{120/102/012} & 0 & -\\
+$P_{1211}$ & \pair{210/111/021} & 0 & - & $P_{2212}$ & \pair{120/102/021} & 15 & 5,5,5\\
+$P_{1311}$ & \pair{210/111/030} & 0 & - & $P_{2312}$ & \pair{120/102/030} & 0 & -\\
+$P_{2211}$ & \pair{120/111/021} & 12 & 4,4,4 & $P_{3112}$ & \pair{030/102/012} & 10 & 5,5\\
+$P_{2311}$ & \pair{120/111/030} & 0 & - & $P_{3212}$ & \pair{030/102/021} & 0 & -\\
+$P_{3311}$ & \pair{030/111/030} & 0 & - & $P_{3312}$ & \pair{030/102/030} & 0 & -\\
+$P_{1112}$ & \pair{210/102/012} & 0 & - & $A_{3}$ & \pair{111/111/111} & 0 & -\\
+$P_{1212}$ & \pair{210/102/021} & 0 & - & $A_{4}$ & \pair{012/111/210} & 0 & -\\
+$P_{1312}$ & \pair{210/102/030} & 0 & - & $C$ & \pair{012/102/111} & 12 & 4,4,4\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here is a reproducible specification of the finite check. In a row with
+two known neighbours, try the three possible last colours and accept only
+a triple with the prescribed multiplicities. For each of the eighteen
+matrices run the following computation. The list $D$ contains the simultaneous
+rotations of the pairs in its row of Theorem~\ref{main}, or is empty.
+\begin{quote}\small
+For each $v\in D$ of length $d$, read it periodically. Check both rows at
+every residue modulo $d$, that every colour occurs, and that every shift
+$1,\ldots,d-1$ changes at least one pair. Form the list $H$ of its initial
+states over all $v\in D$ and check that $H$ has distinct entries.\\[3pt]
+For each $s\in\{1,2,3\}^8$, set $t=s$. Try thirteen steps from $t$,
+replacing $t$ by $F(t)$ each time. If a step fails, go to the next $s$.
+If all steps succeed, check that $s\in H$.
+\end{quote}
+For example, with $P_{2211}$ the first pair gives the cycle
+\[
+\pair{11332233}\to\pair{12322332}\to\pair{22223322}\to\pair{21233223}
+\to\pair{11332233}.
+\]
+The number thirteen concerns the test alone. For $P_{2112}$ the state
+\pair{33131222} takes twelve steps to \pair{33222131}, where a spoke of
+colour 1 is impossible in the outer row \pair{012}. Thus twelve would not
+suffice for this test.
+
+Every graph solution passes all thirteen steps. The check identifies its
+initial state with exactly one entry of $D$. Lemma~\ref{state} gives equality
+of the full words. Conversely the residue checks give a surjective local
+solution on the integers. Its periods are exactly the multiples of $d$ by
+division with remainder. It descends to the graph precisely for $d\mid n$.
+Each primitive pair contributes $d$ labelled phases in that case, regardless
+of $n/d$. This yields every entry of the first table.
+\end{proof}
+\newpage
+\section{Relation to earlier results}
+Karami classified two-colour matrices for step three
+\cite[Theorems 3.1--3.4]{k2} and three-colour matrices for step two
+\cite[Theorem 5.1]{k3}. Merging two colours gives an equitable partition
+only if their rows agree in the column of the remaining colour. For example,
+in $P_{2212}$ merge the ends of the path. In the order centre, ends, the
+two rows become $(0,3),(2,1)$. Theorem 3.4 of \cite{k2} gives $5\mid n$.
+A merged colouring does not specify the possible splits. Also, the two
+period-five examples in \cite[Proposition 4.1]{k3} carry over because
+$3\equiv-2\pmod 5$. The full step-two classification cannot be transferred
+in this way.
+
+The four positive constructions are already implicit in Alaeiyan and
+Qajar \cite[Table 6]{aq}. Reading the labels of their M\"obius--Kantor
+and Desargues graphs in index order gives the following pairs, each repeated
+twice. Take white, black, red as $1,2,3$ and interchange 2 and 3 for their
+$A_{15}$ alone.
+\begin{center}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Graph & Matrix in \cite{aq} & Here & Pair\\
+\midrule
+$\GP(8,3)$ & $A_{15}$ & $P_{2211}$ & \pair{1232/1232}\\
+$\GP(8,3)$ & $A_{17}$ & $C$        & \pair{1323/2313}\\
+$\GP(10,3)$& $A_{6}$ & $P_{3112}$ & \pair{12332/23333}\\
+$\GP(10,3)$& $A_{10}$& $P_{2212}$ & \pair{12332/13223}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Repeating each pair works at every allowed multiple of its length.
+Theorem 2.3(4)--(5) of \cite{aq}, applied at order $2n$, already implies
+$4\mid n$ for $A_{15}$ and $5\mid n$ for $A_6,A_{10}$. For $A_{17}$,
+part (2) implies $n$ is even. The even outer and odd inner vertices then
+form one side of a bipartition. The difference $w$ of the two row vectors
+of colour-class sizes satisfies $wC=-3w$ by counting edges into each
+colour. Since $\det(C+3I)=24$, the sizes agree on the two sides. The
+three total sizes have ratio $1:1:2$, so the first size $n/2$ is even.
+Thus the existence conditions for these four classes follow already with
+a short deduction. Our calculation excludes the other classes uniformly
+and exhausts the labelled colourings and phases.
+
+\paragraph{Verification and contributions.}
+In Lean 4, \texttt{GP.classification} proves \texttt{GP.Classification} using
+colours $0,1,2$ in place of $1,2,3$. The finite checks use kernel reduction.
+Bowen Zuo supplied the ideas, decisions and methods and coordinated the work.
+Xiaojuan Luo oversaw the research direction. AI assisted with coding and drafting.
+\begingroup\small
+\begin{thebibliography}{3}
+\bibitem{aq} M. Alaeiyan and S. Qajar, Matrix parameters and perfect
+3-colorings of symmetric cubic graphs, \emph{Tamkang J. Math.},
+\href{https://doi.org/10.5556/j.tkjm.58.2027.5894}{doi:10.5556/j.tkjm.58.2027.5894}.
+\bibitem{k2} H. Karami, Perfect 2-colorings of the generalized Petersen graph
+$GP(n,3)$, \emph{Electron. J. Graph Theory Appl.} \textbf{10} (2022), 239--245.
+\href{https://doi.org/10.5614/ejgta.2022.10.1.16}{doi:10.5614/ejgta.2022.10.1.16}.
+\bibitem{k3} H. Karami, Perfect 3-colorings of the generalized Petersen graphs
+$GP(n,2)$, \href{https://arxiv.org/abs/2611.21435v1}{arXiv:2611.21435v1} (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

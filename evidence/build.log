@@ -1,0 +1,552 @@
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Basic69.olean Basic69.lean e3b5b19eae15e4be66b78a1d39b3128fb2f02f5fbc0385c155865aed3fee766d
+exit 0 seconds 0.542
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Graph69.olean Graph69.lean b19fd447fd0286f942c80263ce5b8ff6ff3fb55a9596f0b2813cffc3f4cfb85c
+exit 0 seconds 1.347
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Spec69.olean Spec69.lean 937f480cc2cbb14cc815d421702fb95dfe784d265c9b2cbef3cb471ea7e60a98
+exit 0 seconds 0.549
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Data69.olean Data69.lean 467328a3db9769770a250d686dcb82084877eadcf54bc41fd68976908d7d0f5c
+exit 0 seconds 0.648
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Step69.olean Step69.lean 1167fb8dd706a5e49e593264d3c097309ec64d79f7c5de776e16ba417bfe332c
+exit 0 seconds 0.5
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Good69.olean Good69.lean 8fda99d673e3c568af36a56d78ed21b78680153e03b85ce00998cbdda23d62e3
+exit 0 seconds 0.562
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Sound69.olean Sound69.lean 38618b5fceeb9f692f78100211db97db0221ed09a7a0210a1b8104d2b88d58c0
+exit 0 seconds 0.661
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case0.olean Case0.lean 2c67a55dad33af594ea0d0b691dd71a150dec169678d979136527ec6b2e7bcdb
+exit 0 seconds 11.276
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case1.olean Case1.lean d760a4490f4f6e643b844c0cb92f7011e9fd3f9d5bebc255714f8e418c0e8285
+exit 0 seconds 11.194
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case2.olean Case2.lean c97da85ef0ce68eca637df382e0f7a5f1df3707f01eeb0744c1297c53aa59ac7
+exit 0 seconds 10.248
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case3.olean Case3.lean df6079c80fe5f2aa1059c7b95461b20deef10f251edc8cdadb52fcba7498dd0d
+exit 0 seconds 11.308
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case4.olean Case4.lean 51999921c4bcf48a786a386cfafdf073d2753084b24eb35828f4c6131471011a
+exit 0 seconds 8.712
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case5.olean Case5.lean c50b78a2aa1a76714a4a98fac5c7acea25435d55295d173e2f024a248c62a9fc
+exit 0 seconds 7.181
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case6.olean Case6.lean d751bd1c4063dd6bdf6753102657a2db32356e53c6c002deb2c500343f198526
+exit 0 seconds 7.451
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case7.olean Case7.lean b0ca3ca56f564c58463e90f2c2f26ea8ad64414533a3fdd5fa493d022efec722
+exit 0 seconds 7.351
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case8.olean Case8.lean 75eab21cfad10c6b01607fb97985c29653749df905a8bcdce4a1d4ddd056ef84
+exit 0 seconds 6.33
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case9.olean Case9.lean eedad37e754cc10bd32187dad1e6149c5fb691b6d581c4c83c43d8f84b8bd14d
+exit 0 seconds 8.055
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case10.olean Case10.lean 7cf03524be684b25337d838791eed7f6a7047d278b6f52a48f20836d4c7ebeb9
+exit 0 seconds 8.348
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case11.olean Case11.lean ae8a49932a21d5db0fca777a6c02baa9265e6274e27a70ff6dd3aebdb3cdba98
+exit 0 seconds 7.031
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case12.olean Case12.lean 584aa6574aa1849860ad3ae4f98421de0c783fbb960593f15e72599cf37cb512
+exit 0 seconds 7.049
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case13.olean Case13.lean 62e4c692ec37e1be28577eaa9d31b9021c8ba687aedf6474c8acac5644321821
+exit 0 seconds 7.127
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case14.olean Case14.lean 632e2b1da32d6396da46aa6a6d19a53fa103d77e9a118a8e1fec270ea6177b14
+exit 0 seconds 5.491
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case15.olean Case15.lean f44501c7709b9a851a36a26d9becb45059b578c2ed572fb5da0fd250395c9273
+exit 0 seconds 16.34
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case16.olean Case16.lean 4fea9598307f0d8552d76caf1011d77445ecca7cc586a04457a2b034627a63af
+exit 0 seconds 9.655
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Case17.olean Case17.lean ba7238af8d75679bf62a32b2de1ad8557caa5c4cc420d7bdbbea648ae48cf7bd
+exit 0 seconds 10.68
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Catalogue69.olean Catalogue69.lean b5509c28689a02dd5046494f0cc6fd8c15aaab735f07574f693653d8df46540d
+exit 0 seconds 1.429
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Rename69.olean Rename69.lean 8fa06c26011b9ce2140f1083a61039bd26545e1b9c847eb435a2c985b523ef5b
+exit 0 seconds 0.53
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Contract69.olean Contract69.lean 5c4b7dbe3eaea887ad5507d8c123617bd9f59e4f613fdb54aa9290384e8066b7
+exit 0 seconds 0.805
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Count69.olean Count69.lean 832509d549b4457bf44fee24aef666f55a6ae99f209f5a78efa5a8306d06131d
+exit 0 seconds 0.829
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Screen69.olean Screen69.lean c64b5d7c4528a493ff51058555ba133fcae2f94a63731996aef0ea99d8619e5d
+exit 0 seconds 3.789
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Main69.olean Main69.lean 42b0b66769c5b106b32ba72600e70017d26b3b5f921c9f9fc23142375f0eac02
+exit 0 seconds 0.904
+$ lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Audit69.olean Audit69.lean b32ffe3573071883d2cbf21dc56ab769a118ce73934d5228c6565351bcac6f48
+GP.C : Type
+'GP.C' does not depend on any axioms
+GP.Mat : Type
+'GP.Mat' does not depend on any axioms
+GP.Word : Type
+'GP.Word' does not depend on any axioms
+GP.hit : GP.C → GP.C → ℕ
+'GP.hit' does not depend on any axioms
+GP.cnt : GP.C → GP.C → GP.C → GP.C → ℕ
+'GP.cnt' does not depend on any axioms
+GP.Local : GP.Mat → GP.Word → Prop
+'GP.Local' does not depend on any axioms
+GP.Onto : GP.Word → Prop
+'GP.Onto' does not depend on any axioms
+GP.Period : GP.Word → ℕ → Prop
+'GP.Period' does not depend on any axioms
+GP.Perfect : ℕ → GP.Mat → GP.Word → Prop
+'GP.Perfect' does not depend on any axioms
+GP.row : ℕ → ℕ → ℕ → GP.C → ℕ
+'GP.row' depends on axioms: [propext]
+GP.mat : (GP.C → ℕ) → (GP.C → ℕ) → (GP.C → ℕ) → GP.C → GP.C → ℕ
+'GP.mat' depends on axioms: [propext]
+GP.reps : List GP.Mat
+'GP.reps' depends on axioms: [propext]
+GP.Rel : GP.Mat → GP.Mat → Equiv.Perm GP.C → Prop
+'GP.Rel' depends on axioms: [Quot.sound]
+GP.finite0 : GP.check GP.M0 GP.words0 = true
+'GP.finite0' depends on axioms: [propext]
+GP.finite1 : GP.check GP.M1 GP.words1 = true
+'GP.finite1' depends on axioms: [propext]
+GP.finite10 : GP.check GP.M10 GP.words10 = true
+'GP.finite10' depends on axioms: [propext]
+GP.finite11 : GP.check GP.M11 GP.words11 = true
+'GP.finite11' depends on axioms: [propext]
+GP.finite12 : GP.check GP.M12 GP.words12 = true
+'GP.finite12' depends on axioms: [propext]
+GP.finite13 : GP.check GP.M13 GP.words13 = true
+'GP.finite13' depends on axioms: [propext]
+GP.finite14 : GP.check GP.M14 GP.words14 = true
+'GP.finite14' depends on axioms: [propext]
+GP.finite15 : GP.check GP.M15 GP.words15 = true
+'GP.finite15' depends on axioms: [propext]
+GP.finite16 : GP.check GP.M16 GP.words16 = true
+'GP.finite16' depends on axioms: [propext]
+GP.finite17 : GP.check GP.M17 GP.words17 = true
+'GP.finite17' depends on axioms: [propext]
+GP.finite2 : GP.check GP.M2 GP.words2 = true
+'GP.finite2' depends on axioms: [propext]
+GP.finite3 : GP.check GP.M3 GP.words3 = true
+'GP.finite3' depends on axioms: [propext]
+GP.finite4 : GP.check GP.M4 GP.words4 = true
+'GP.finite4' depends on axioms: [propext]
+GP.finite5 : GP.check GP.M5 GP.words5 = true
+'GP.finite5' depends on axioms: [propext]
+GP.finite6 : GP.check GP.M6 GP.words6 = true
+'GP.finite6' depends on axioms: [propext]
+GP.finite7 : GP.check GP.M7 GP.words7 = true
+'GP.finite7' depends on axioms: [propext]
+GP.finite8 : GP.check GP.M8 GP.words8 = true
+'GP.finite8' depends on axioms: [propext]
+GP.finite9 : GP.check GP.M9 GP.words9 = true
+'GP.finite9' depends on axioms: [propext]
+GP.phases : GP.Block → List GP.Block
+'GP.phases' does not depend on any axioms
+GP.Certified : GP.Entry → Prop
+'GP.Certified' depends on axioms: [propext]
+GP.e0 : GP.Entry
+'GP.e0' depends on axioms: [propext]
+GP.cert0 : GP.Certified GP.e0
+'GP.cert0' depends on axioms: [propext, Quot.sound]
+GP.e1 : GP.Entry
+'GP.e1' depends on axioms: [propext]
+GP.cert1 : GP.Certified GP.e1
+'GP.cert1' depends on axioms: [propext, Quot.sound]
+GP.e2 : GP.Entry
+'GP.e2' depends on axioms: [propext]
+GP.cert2 : GP.Certified GP.e2
+'GP.cert2' depends on axioms: [propext, Quot.sound]
+GP.e3 : GP.Entry
+'GP.e3' depends on axioms: [propext]
+GP.cert3 : GP.Certified GP.e3
+'GP.cert3' depends on axioms: [propext, Quot.sound]
+GP.e4 : GP.Entry
+'GP.e4' depends on axioms: [propext]
+GP.cert4 : GP.Certified GP.e4
+'GP.cert4' depends on axioms: [propext, Quot.sound]
+GP.e5 : GP.Entry
+'GP.e5' depends on axioms: [propext]
+GP.cert5 : GP.Certified GP.e5
+'GP.cert5' depends on axioms: [propext, Quot.sound]
+GP.e6 : GP.Entry
+'GP.e6' depends on axioms: [propext]
+GP.cert6 : GP.Certified GP.e6
+'GP.cert6' depends on axioms: [propext, Quot.sound]
+GP.e7 : GP.Entry
+'GP.e7' depends on axioms: [propext]
+GP.cert7 : GP.Certified GP.e7
+'GP.cert7' depends on axioms: [propext, Quot.sound]
+GP.e8 : GP.Entry
+'GP.e8' depends on axioms: [propext]
+GP.cert8 : GP.Certified GP.e8
+'GP.cert8' depends on axioms: [propext, Quot.sound]
+GP.e9 : GP.Entry
+'GP.e9' depends on axioms: [propext]
+GP.cert9 : GP.Certified GP.e9
+'GP.cert9' depends on axioms: [propext, Quot.sound]
+GP.e10 : GP.Entry
+'GP.e10' depends on axioms: [propext]
+GP.cert10 : GP.Certified GP.e10
+'GP.cert10' depends on axioms: [propext, Quot.sound]
+GP.e11 : GP.Entry
+'GP.e11' depends on axioms: [propext]
+GP.cert11 : GP.Certified GP.e11
+'GP.cert11' depends on axioms: [propext, Quot.sound]
+GP.e12 : GP.Entry
+'GP.e12' depends on axioms: [propext]
+GP.cert12 : GP.Certified GP.e12
+'GP.cert12' depends on axioms: [propext, Quot.sound]
+GP.e13 : GP.Entry
+'GP.e13' depends on axioms: [propext]
+GP.cert13 : GP.Certified GP.e13
+'GP.cert13' depends on axioms: [propext, Quot.sound]
+GP.e14 : GP.Entry
+'GP.e14' depends on axioms: [propext]
+GP.cert14 : GP.Certified GP.e14
+'GP.cert14' depends on axioms: [propext, Quot.sound]
+GP.e15 : GP.Entry
+'GP.e15' depends on axioms: [propext]
+GP.cert15 : GP.Certified GP.e15
+'GP.cert15' depends on axioms: [propext, Quot.sound]
+GP.e16 : GP.Entry
+'GP.e16' depends on axioms: [propext]
+GP.cert16 : GP.Certified GP.e16
+'GP.cert16' depends on axioms: [propext, Quot.sound]
+GP.e17 : GP.Entry
+'GP.e17' depends on axioms: [propext]
+GP.cert17 : GP.Certified GP.e17
+'GP.cert17' depends on axioms: [propext, Quot.sound]
+GP.catalogue : List GP.Entry
+'GP.catalogue' depends on axioms: [propext]
+GP.matrices : List.map GP.Entry.matrix GP.catalogue = GP.reps
+'GP.matrices' depends on axioms: [propext]
+GP.all_certified : ∀ e ∈ GP.catalogue, GP.Certified e
+'GP.all_certified' depends on axioms: [propext, Quot.sound]
+GP.InClass : GP.Mat → GP.Entry → Prop
+'GP.InClass' depends on axioms: [Quot.sound]
+GP.Realizes : (n : ℕ) → [NeZero n] → GP.Mat → Prop
+'GP.Realizes' depends on axioms: [propext, Quot.sound]
+GP.numberOf : (n : ℕ) → [NeZero n] → GP.Mat → ℕ
+'GP.numberOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+GP.Classification : Prop
+'GP.Classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.matches : ∀ {M : GP.Mat} {vs : List GP.Block},
+  GP.Match M vs →
+    (∀ (t u : GP.Word), GP.Local M t → GP.Local M u → GP.state t 0 = GP.state u 0 → t = u) →
+      ∀ (n : ℕ) (t : GP.Word), GP.Perfect n M t ↔ ∃ v ∈ vs, List.length v ∣ n ∧ t = GP.spell v
+'GP.matches' depends on axioms: [propext]
+@GP.finite_solutions : ∀ {M : GP.Mat} {vs : List GP.Block},
+  GP.Match M vs →
+    (∀ (t u : GP.Word), GP.Local M t → GP.Local M u → GP.state t 0 = GP.state u 0 → t = u) →
+      ∀ (n : ℕ), Finite { t // GP.Perfect n M t }
+'GP.finite_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.count : ∀ {M : GP.Mat} {vs : List GP.Block},
+  GP.Match M vs →
+    (∀ (t u : GP.Word), GP.Local M t → GP.Local M u → GP.state t 0 = GP.state u 0 → t = u) →
+      ∀ (n : ℕ), Nat.card { t // GP.Perfect n M t } = (List.filter (fun v => decide (List.length v ∣ n)) vs).length
+'GP.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+GP.words0 : List GP.Block
+'GP.words0' does not depend on any axioms
+GP.M0 : GP.Mat
+'GP.M0' depends on axioms: [propext]
+GP.words1 : List GP.Block
+'GP.words1' does not depend on any axioms
+GP.M1 : GP.Mat
+'GP.M1' depends on axioms: [propext]
+GP.words2 : List GP.Block
+'GP.words2' does not depend on any axioms
+GP.M2 : GP.Mat
+'GP.M2' depends on axioms: [propext]
+GP.words3 : List GP.Block
+'GP.words3' depends on axioms: [propext]
+GP.M3 : GP.Mat
+'GP.M3' depends on axioms: [propext]
+GP.words4 : List GP.Block
+'GP.words4' does not depend on any axioms
+GP.M4 : GP.Mat
+'GP.M4' depends on axioms: [propext]
+GP.words5 : List GP.Block
+'GP.words5' does not depend on any axioms
+GP.M5 : GP.Mat
+'GP.M5' depends on axioms: [propext]
+GP.words6 : List GP.Block
+'GP.words6' does not depend on any axioms
+GP.M6 : GP.Mat
+'GP.M6' depends on axioms: [propext]
+GP.words7 : List GP.Block
+'GP.words7' does not depend on any axioms
+GP.M7 : GP.Mat
+'GP.M7' depends on axioms: [propext]
+GP.words8 : List GP.Block
+'GP.words8' does not depend on any axioms
+GP.M8 : GP.Mat
+'GP.M8' depends on axioms: [propext]
+GP.words9 : List GP.Block
+'GP.words9' does not depend on any axioms
+GP.M9 : GP.Mat
+'GP.M9' depends on axioms: [propext]
+GP.words10 : List GP.Block
+'GP.words10' depends on axioms: [propext]
+GP.M10 : GP.Mat
+'GP.M10' depends on axioms: [propext]
+GP.words11 : List GP.Block
+'GP.words11' does not depend on any axioms
+GP.M11 : GP.Mat
+'GP.M11' depends on axioms: [propext]
+GP.words12 : List GP.Block
+'GP.words12' depends on axioms: [propext]
+GP.M12 : GP.Mat
+'GP.M12' depends on axioms: [propext]
+GP.words13 : List GP.Block
+'GP.words13' does not depend on any axioms
+GP.M13 : GP.Mat
+'GP.M13' depends on axioms: [propext]
+GP.words14 : List GP.Block
+'GP.words14' does not depend on any axioms
+GP.M14 : GP.Mat
+'GP.M14' depends on axioms: [propext]
+GP.words15 : List GP.Block
+'GP.words15' does not depend on any axioms
+GP.M15 : GP.Mat
+'GP.M15' depends on axioms: [propext]
+GP.words16 : List GP.Block
+'GP.words16' does not depend on any axioms
+GP.M16 : GP.Mat
+'GP.M16' depends on axioms: [propext]
+GP.words17 : List GP.Block
+'GP.words17' depends on axioms: [propext]
+GP.M17 : GP.Mat
+'GP.M17' depends on axioms: [propext]
+GP.goodB : GP.Mat → GP.Block → Bool
+'GP.goodB' depends on axioms: [propext]
+GP.good_sound : ∀ (M : GP.Mat) (v : GP.Block), GP.goodB M v = true → GP.Good M v
+'GP.good_sound' depends on axioms: [propext, Quot.sound]
+GP.Vertex : ℕ → Type
+'GP.Vertex' does not depend on any axioms
+GP.step69 : Bool → ℕ
+'GP.step69' does not depend on any axioms
+@GP.back69 : {n : ℕ} → GP.Vertex n → GP.Vertex n
+'GP.back69' depends on axioms: [propext, Quot.sound]
+@GP.spoke69 : {n : ℕ} → GP.Vertex n → GP.Vertex n
+'GP.spoke69' does not depend on any axioms
+@GP.next69 : {n : ℕ} → GP.Vertex n → GP.Vertex n
+'GP.next69' depends on axioms: [propext, Quot.sound]
+@GP.neighbors : {n : ℕ} → GP.Vertex n → Finset (GP.Vertex n)
+'GP.neighbors' depends on axioms: [propext, Quot.sound]
+GP.GraphPerfect : (n : ℕ) → [NeZero n] → GP.Mat → (Bool × ZMod n → GP.C) → Prop
+'GP.GraphPerfect' depends on axioms: [propext, Quot.sound]
+@GP.neighbors_outer : ∀ {n : ℕ} (i : ZMod n), GP.neighbors (false, i) = {(false, i - 1), (true, i), (false, i + 1)}
+'GP.neighbors_outer' depends on axioms: [propext, Quot.sound]
+@GP.neighbors_inner : ∀ {n : ℕ} (i : ZMod n), GP.neighbors (true, i) = {(true, i - 3), (false, i), (true, i + 3)}
+'GP.neighbors_inner' depends on axioms: [propext, Quot.sound]
+@GP.neighbors_symm : ∀ {n : ℕ} {v u : GP.Vertex n}, u ∈ GP.neighbors v → v ∈ GP.neighbors u
+'GP.neighbors_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.neighbors_irrefl : ∀ {n : ℕ}, 7 ≤ n → ∀ (v : GP.Vertex n), v ∉ GP.neighbors v
+'GP.neighbors_irrefl' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.neighbors_distinct : ∀ {n : ℕ},
+  7 ≤ n → ∀ (v : GP.Vertex n), GP.back69 v ≠ GP.spoke69 v ∧ GP.back69 v ≠ GP.next69 v ∧ GP.spoke69 v ≠ GP.next69 v
+'GP.neighbors_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.neighbors_card : ∀ {n : ℕ}, 7 ≤ n → ∀ (v : GP.Vertex n), (GP.neighbors v).card = 3
+'GP.neighbors_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.count_neighbors : ∀ {n : ℕ},
+  7 ≤ n →
+    ∀ (v : GP.Vertex n) (f : GP.Vertex n → GP.C) (j : GP.C),
+      {u ∈ GP.neighbors v | f u = j}.card = GP.cnt (f (GP.back69 v)) (f (GP.spoke69 v)) (f (GP.next69 v)) j
+'GP.count_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.graphWord : {n : ℕ} → (GP.Vertex n → GP.C) → GP.Word
+'GP.graphWord' depends on axioms: [propext, Quot.sound]
+@GP.graphWord_period : ∀ {n : ℕ} (f : GP.Vertex n → GP.C), GP.Period (GP.graphWord f) n
+'GP.graphWord_period' depends on axioms: [propext, Quot.sound]
+@GP.graphWord_onto : ∀ {n : ℕ} (f : GP.Vertex n → GP.C), GP.Onto (GP.graphWord f) ↔ Function.Surjective f
+'GP.graphWord_onto' depends on axioms: [propext, Quot.sound]
+@GP.graphWord_local : ∀ {n : ℕ},
+  7 ≤ n →
+    ∀ (M : GP.Mat) (f : GP.Vertex n → GP.C),
+      GP.Local M (GP.graphWord f) ↔ ∀ (v : GP.Vertex n) (j : GP.C), M (f v) j = {u ∈ GP.neighbors v | f u = j}.card
+'GP.graphWord_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.graphPerfect_iff : ∀ {n : ℕ} [inst : NeZero n],
+  7 ≤ n → ∀ (M : GP.Mat) (f : GP.Vertex n → GP.C), GP.GraphPerfect n M f ↔ GP.Perfect n M (GP.graphWord f)
+'GP.graphPerfect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+GP.wordGraph : (n : ℕ) → [NeZero n] → GP.Word → GP.Vertex n → GP.C
+'GP.wordGraph' depends on axioms: [propext]
+@GP.wordGraph_graphWord : ∀ {n : ℕ} [inst : NeZero n] (f : GP.Vertex n → GP.C), GP.wordGraph n (GP.graphWord f) = f
+'GP.wordGraph_graphWord' depends on axioms: [propext, Quot.sound]
+@GP.graphWord_wordGraph : ∀ {n : ℕ} [inst : NeZero n] {w : GP.Word}, GP.Period w n → GP.graphWord (GP.wordGraph n w) = w
+'GP.graphWord_wordGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+GP.graphEquiv : (n : ℕ) →
+  [inst : NeZero n] → 7 ≤ n → (M : GP.Mat) → { f // GP.GraphPerfect n M f } ≃ { w // GP.Perfect n M w }
+'GP.graphEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.graphEquiv_apply : ∀ {n : ℕ} [inst : NeZero n] (hn : 7 ≤ n) (M : GP.Mat) (f : { f // GP.GraphPerfect n M f })
+  (i : ℤ), ↑((GP.graphEquiv n hn M) f) i = (↑f (false, ↑i), ↑f (true, ↑i))
+'GP.graphEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.graphEquiv_symm_apply : ∀ {n : ℕ} [inst : NeZero n] (hn : 7 ≤ n) (M : GP.Mat) (w : { w // GP.Perfect n M w })
+  (i : ℤ),
+  ↑((GP.graphEquiv n hn M).symm w) (false, ↑i) = (↑w i).1 ∧ ↑((GP.graphEquiv n hn M).symm w) (true, ↑i) = (↑w i).2
+'GP.graphEquiv_symm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.graph_screen : ∀ {n : ℕ} [inst : NeZero n] {M : GP.Mat},
+  7 ≤ n → GP.Realizes n M → ∃ e ∈ GP.catalogue, GP.InClass M e
+'GP.graph_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.labelled_count : ∀ {n : ℕ} [inst : NeZero n] {M : GP.Mat} {e : GP.Entry} {p : Equiv.Perm GP.C},
+  7 ≤ n → e ∈ GP.catalogue → GP.Rel M e.matrix p → GP.numberOf n M = if e.period ∣ n then e.number else 0
+'GP.labelled_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@GP.labelled_words : ∀ {n : ℕ} [inst : NeZero n] {M : GP.Mat} {e : GP.Entry} {p : Equiv.Perm GP.C},
+  7 ≤ n →
+    e ∈ GP.catalogue →
+      GP.Rel M e.matrix p →
+        ∀ (f : GP.Vertex n → GP.C),
+          GP.GraphPerfect n M f ↔
+            e.period ∣ n ∧ ∃ v ∈ List.flatMap GP.phases e.bases, GP.graphWord f = GP.rename p (GP.spell v)
+'GP.labelled_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+GP.classification : GP.Classification
+'GP.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+GP.rename : Equiv.Perm GP.C → GP.Word → GP.Word
+'GP.rename' depends on axioms: [Quot.sound]
+GP.rename_symm_rename : ∀ (p : Equiv.Perm GP.C) (t : GP.Word), GP.rename (Equiv.symm p) (GP.rename p t) = t
+'GP.rename_symm_rename' depends on axioms: [propext, Quot.sound]
+GP.rename_rename_symm : ∀ (p : Equiv.Perm GP.C) (t : GP.Word), GP.rename p (GP.rename (Equiv.symm p) t) = t
+'GP.rename_rename_symm' depends on axioms: [propext, Quot.sound]
+@GP.Rel.symm : ∀ {M R : GP.Mat} {p : Equiv.Perm GP.C}, GP.Rel M R p → GP.Rel R M (Equiv.symm p)
+'GP.Rel.symm' depends on axioms: [Quot.sound]
+GP.cnt_rename : ∀ (p : Equiv.Perm GP.C) (x y z j : GP.C), GP.cnt (p x) (p y) (p z) (p j) = GP.cnt x y z j
+'GP.cnt_rename' depends on axioms: [propext, Quot.sound]
+@GP.rename_perfect : ∀ {M R : GP.Mat} {p : Equiv.Perm GP.C},
+  GP.Rel M R p → ∀ {n : ℕ} {t : GP.Word}, GP.Perfect n R t → GP.Perfect n M (GP.rename p t)
+'GP.rename_perfect' depends on axioms: [propext, Quot.sound]
+@GP.rename_iff : ∀ {M R : GP.Mat} {p : Equiv.Perm GP.C},
+  GP.Rel M R p → ∀ (n : ℕ) (t : GP.Word), GP.Perfect n M (GP.rename p t) ↔ GP.Perfect n R t
+'GP.rename_iff' depends on axioms: [propext, Quot.sound]
+@GP.renameEquiv : {M R : GP.Mat} →
+  {p : Equiv.Perm GP.C} → GP.Rel M R p → (n : ℕ) → { t // GP.Perfect n R t } ≃ { t // GP.Perfect n M t }
+'GP.renameEquiv' depends on axioms: [propext, Quot.sound]
+GP.Screening.casesC : ∀ (x : GP.C), x = 0 ∨ x = 1 ∨ x = 2
+'GP.Screening.casesC' depends on axioms: [propext]
+GP.Screening.rows : List (GP.C → ℕ)
+'GP.Screening.rows' depends on axioms: [propext]
+GP.Screening.permMap : GP.C → GP.C → GP.C → GP.C → GP.C
+'GP.Screening.permMap' depends on axioms: [propext]
+GP.Screening.perm : (x y z u v w : GP.C) →
+  (∀ (i : GP.C), GP.Screening.permMap u v w (GP.Screening.permMap x y z i) = i) →
+    (∀ (i : GP.C), GP.Screening.permMap x y z (GP.Screening.permMap u v w i) = i) → Equiv.Perm GP.C
+'GP.Screening.perm' depends on axioms: [propext]
+GP.Screening.perms : List (Equiv.Perm GP.C)
+'GP.Screening.perms' depends on axioms: [propext]
+GP.Screening.support : GP.Mat → Prop
+'GP.Screening.support' depends on axioms: [propext]
+GP.Screening.linked : GP.Mat → Prop
+'GP.Screening.linked' depends on axioms: [propext]
+GP.Screening.admissible : GP.Mat → Prop
+'GP.Screening.admissible' depends on axioms: [propext]
+GP.Screening.covered : GP.Mat → Bool
+'GP.Screening.covered' depends on axioms: [propext, Quot.sound]
+GP.Screening.cnt_mem : ∀ (x y z : GP.C), GP.cnt x y z ∈ GP.Screening.rows
+'GP.Screening.cnt_mem' depends on axioms: [propext, Quot.sound]
+GP.Screening.surviving : (GP.Mat → Bool) → ℕ
+'GP.Screening.surviving' depends on axioms: [propext]
+GP.Screening.screen_counts : (GP.Screening.surviving fun x => true) = 1000 ∧
+  (GP.Screening.surviving fun M => decide (GP.Screening.support M)) = 136 ∧
+    (GP.Screening.surviving fun M => decide (GP.Screening.support M ∧ GP.Screening.linked M)) = 108 ∧
+      (GP.Screening.surviving fun M => decide (GP.Screening.admissible M)) = 88
+'GP.Screening.screen_counts' depends on axioms: [propext]
+GP.Screening.table : (GP.Screening.rows.all fun a =>
+    GP.Screening.rows.all fun b =>
+      GP.Screening.rows.all fun c =>
+        !decide (GP.Screening.admissible (GP.mat a b c)) || GP.Screening.covered (GP.mat a b c)) =
+  true
+'GP.Screening.table' depends on axioms: [propext, Quot.sound]
+@GP.Screening.covered_of_admissible : ∀ {M : GP.Mat},
+  (∀ (i : GP.C), M i ∈ GP.Screening.rows) → GP.Screening.admissible M → ∃ R ∈ GP.reps, ∃ p, GP.Rel M R p
+'GP.Screening.covered_of_admissible' depends on axioms: [propext, Quot.sound]
+@GP.Screening.rows_of_local : ∀ {w : GP.Word} {M : GP.Mat},
+  GP.Onto w → GP.Local M w → ∀ (x : GP.C), M x ∈ GP.Screening.rows
+'GP.Screening.rows_of_local' depends on axioms: [propext, Quot.sound]
+GP.Screening.cnt_three : ∀ (x y z c : GP.C), GP.cnt x y z c = 3 → x = c ∧ y = c ∧ z = c
+'GP.Screening.cnt_three' does not depend on any axioms
+@GP.Screening.no_isolated : ∀ {w : GP.Word} {M : GP.Mat}, GP.Onto w → GP.Local M w → ∀ (x : GP.C), M x x ≠ 3
+'GP.Screening.no_isolated' depends on axioms: [propext, Quot.sound]
+GP.Screening.total : (ℤ → ℕ) → ℤ → ℕ → ℕ
+'GP.Screening.total' does not depend on any axioms
+GP.Screening.total_end : ∀ (f : ℤ → ℕ) (i : ℤ) (n : ℕ),
+  GP.Screening.total f i (n + 1) = GP.Screening.total f i n + f (i + ↑n)
+'GP.Screening.total_end' depends on axioms: [propext, Quot.sound]
+@GP.Screening.total_shift : ∀ {n : ℕ} {f : ℤ → ℕ},
+  (∀ (i : ℤ), f (i + ↑n) = f i) → ∀ (k : ℤ), GP.Screening.total f k n = GP.Screening.total f 0 n
+'GP.Screening.total_shift' depends on axioms: [propext, Quot.sound]
+GP.Screening.total_add : ∀ (f g : ℤ → ℕ) (i : ℤ) (n : ℕ),
+  GP.Screening.total (fun j => f j + g j) i n = GP.Screening.total f i n + GP.Screening.total g i n
+'GP.Screening.total_add' depends on axioms: [propext, Quot.sound]
+GP.Screening.total_mul : ∀ (f : ℤ → ℕ) (k : ℕ) (i : ℤ) (n : ℕ),
+  GP.Screening.total f i n * k = GP.Screening.total (fun j => f j * k) i n
+'GP.Screening.total_mul' depends on axioms: [propext]
+GP.Screening.total_translate : ∀ (f : ℤ → ℕ) (k i : ℤ) (n : ℕ),
+  GP.Screening.total (fun j => f (j + k)) i n = GP.Screening.total f (i + k) n
+'GP.Screening.total_translate' depends on axioms: [propext, Quot.sound]
+GP.Screening.count : ℕ → GP.Word → GP.C → ℕ
+'GP.Screening.count' does not depend on any axioms
+@GP.Screening.count_pos : ∀ {n : ℕ} {w : GP.Word},
+  7 ≤ n → GP.Period w n → GP.Onto w → ∀ (x : GP.C), 0 < GP.Screening.count n w x
+'GP.Screening.count_pos' depends on axioms: [propext, Quot.sound]
+GP.Screening.edge : ℕ → (ℤ → GP.C) → (ℤ → GP.C) → ℤ → GP.C → GP.C → ℕ
+'GP.Screening.edge' does not depend on any axioms
+@GP.Screening.reverse_edge : ∀ {n : ℕ} {a b : ℤ → GP.C},
+  (∀ (i : ℤ), a (i + ↑n) = a i) →
+    (∀ (i : ℤ), b (i + ↑n) = b i) →
+      ∀ (s : ℤ) (x y : GP.C), GP.Screening.edge n a b s x y = GP.Screening.edge n b a (-s) y x
+'GP.Screening.reverse_edge' depends on axioms: [propext, Quot.sound]
+GP.Screening.layer : ∀ (n : ℕ) (M : GP.Mat) (a b : ℤ → GP.C) (s : ℤ) (x y : GP.C),
+  (∀ (i : ℤ), M (a i) y = GP.cnt (a (i - s)) (b i) (a (i + s)) y) →
+    GP.Screening.total (fun i => GP.hit (a i) x) 0 n * M x y =
+      GP.Screening.edge n a a (-s) x y + GP.Screening.edge n a b 0 x y + GP.Screening.edge n a a s x y
+'GP.Screening.layer' depends on axioms: [propext, Quot.sound]
+@GP.Screening.balance : ∀ {n : ℕ} {M : GP.Mat} {w : GP.Word},
+  GP.Period w n → GP.Local M w → ∀ (x y : GP.C), GP.Screening.count n w x * M x y = GP.Screening.count n w y * M y x
+'GP.Screening.balance' depends on axioms: [propext, Quot.sound]
+@GP.Screening.admissible_of_perfect : ∀ {n : ℕ} {M : GP.Mat} {w : GP.Word},
+  7 ≤ n → GP.Perfect n M w → GP.Screening.admissible M
+'GP.Screening.admissible_of_perfect' depends on axioms: [propext, Quot.sound]
+@GP.screen : ∀ {n : ℕ} {M : GP.Mat} {w : GP.Word}, 7 ≤ n → GP.Perfect n M w → ∃ R ∈ GP.reps, ∃ p, GP.Rel M R p
+'GP.screen' depends on axioms: [propext, Quot.sound]
+GP.pick_cnt : ∀ (l b x : GP.C), GP.pick (GP.cnt l b x) l b = some x
+'GP.pick_cnt' depends on axioms: [propext]
+@GP.forward : ∀ {M : GP.Mat} {t : GP.Word},
+  GP.Local M t → ∀ (i : ℤ), GP.step M (GP.state t i) = some (GP.state t (i + 1))
+'GP.forward' depends on axioms: [propext, Quot.sound]
+GP.back : GP.Mat → GP.St → Option GP.St
+'GP.back' depends on axioms: [propext]
+GP.pick_rev : ∀ (l b x : GP.C), GP.pick (GP.cnt l b x) x b = some l
+'GP.pick_rev' depends on axioms: [propext]
+@GP.backward : ∀ {M : GP.Mat} {t : GP.Word},
+  GP.Local M t → ∀ (i : ℤ), GP.back M (GP.state t (i + 1)) = some (GP.state t i)
+'GP.backward' depends on axioms: [propext, Quot.sound]
+@GP.unique : ∀ {M : GP.Mat} (t u : GP.Word), GP.Local M t → GP.Local M u → GP.state t 0 = GP.state u 0 → t = u
+'GP.unique' depends on axioms: [propext, Quot.sound]
+@GP.tri_true : ∀ {f : GP.C → Bool}, GP.tri f = true → ∀ (i : GP.C), f i = true
+'GP.tri_true' depends on axioms: [propext]
+@GP.check_state : ∀ {M : GP.Mat} {vs : List GP.Block}, GP.check M vs = true → ∀ (s : GP.St), GP.test M vs s 13 s = true
+'GP.check_state' depends on axioms: [propext]
+@GP.survives : ∀ {M : GP.Mat} {vs : List GP.Block} {t : GP.Word},
+  GP.Local M t →
+    ∀ (s : GP.St) (k : ℕ) (i : ℤ), GP.test M vs s k (GP.state t i) = true → ∃ v ∈ vs, s = GP.state (GP.spell v) 0
+'GP.survives' depends on axioms: [propext, Quot.sound]
+@GP.sound : ∀ {M : GP.Mat} {vs : List GP.Block},
+  GP.check M vs = true →
+    vs.all (GP.goodB M) = true → (List.map (fun v => GP.state (GP.spell v) 0) vs).Nodup → GP.Match M vs
+'GP.sound' depends on axioms: [propext, Quot.sound]
+GP.state : GP.Word → ℤ → GP.St
+'GP.state' does not depend on any axioms
+GP.Block : Type
+'GP.Block' does not depend on any axioms
+GP.spell : GP.Block → GP.Word
+'GP.spell' depends on axioms: [propext]
+GP.Good : GP.Mat → GP.Block → Prop
+'GP.Good' depends on axioms: [propext]
+GP.Match : GP.Mat → List GP.Block → Prop
+'GP.Match' depends on axioms: [propext]
+GP.valid : (GP.C → ℕ) → GP.C → GP.C → GP.C → Bool
+'GP.valid' depends on axioms: [propext]
+GP.pick : (GP.C → ℕ) → GP.C → GP.C → Option GP.C
+'GP.pick' depends on axioms: [propext]
+GP.step : GP.Mat → GP.St → Option GP.St
+'GP.step' depends on axioms: [propext]
+GP.test : GP.Mat → List GP.Block → GP.St → ℕ → GP.St → Bool
+'GP.test' depends on axioms: [propext]
+GP.tri : (GP.C → Bool) → Bool
+'GP.tri' depends on axioms: [propext]
+GP.check : GP.Mat → List GP.Block → Bool
+'GP.check' depends on axioms: [propext]
+exit 0 seconds 1.037
+Audited 206 declarations
+PASS build 32 modules

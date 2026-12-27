@@ -1,0 +1,22 @@
+matrix rows=1000 asymmetric=864 disconnected=28 inconsistent=20 kept=88 representatives=18
+P1111 states 6561 undefined 4941 max_chain 7 periods [] phases 0
+P1211 states 6561 undefined 4860 max_chain 9 periods [] phases 0
+P1311 states 6561 undefined 5265 max_chain 11 periods [] phases 0
+P2211 states 6561 undefined 4779 max_chain 9 periods [4, 4, 4] phases 12
+P2311 states 6561 undefined 5184 max_chain 8 periods [] phases 0
+P3311 states 6561 undefined 5589 max_chain 6 periods [] phases 0
+P1112 states 6561 undefined 5427 max_chain 8 periods [] phases 0
+P1212 states 6561 undefined 5346 max_chain 8 periods [] phases 0
+P1312 states 6561 undefined 5751 max_chain 9 periods [] phases 0
+P2112 states 6561 undefined 5508 max_chain 12 periods [] phases 0
+P2212 states 6561 undefined 5427 max_chain 6 periods [5, 5, 5] phases 15
+P2312 states 6561 undefined 5832 max_chain 7 periods [] phases 0
+P3112 states 6561 undefined 5751 max_chain 7 periods [5, 5] phases 10
+P3212 states 6561 undefined 5670 max_chain 7 periods [] phases 0
+P3312 states 6561 undefined 6075 max_chain 9 periods [] phases 0
+A3 states 6561 undefined 3645 max_chain 6 periods [] phases 0
+A4 states 6561 undefined 4941 max_chain 7 periods [] phases 0
+C states 6561 undefined 4779 max_chain 9 periods [4, 4, 4] phases 12
+all states=118098 tried pairs=1062882 invalid=94770 valid=23328 chains_points=118049 cycles=11 phases=49
+named matrices with solutions=18, 4-period phases=72, 5-period phases=150
+PASS
